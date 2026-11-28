@@ -1,0 +1,22 @@
+# 📡 Library yang dibutuhkan app.py (Churn Kitty Telco) 🐱
+
+# Framework dashboard web
+# (>=1.50 dibutuhkan untuk parameter width="stretch" pada tombol, tabel, dan grafik)
+streamlit>=1.50,<2.0
+
+# Olah data
+pandas>=2.1
+numpy>=1.26          # juga dipakai untuk implementasi K-Medoids
+
+# Machine learning: Logistic Regression, Random Forest, Gradient Boosting,
+# K-Means, PCA, silhouette score, dan metrik evaluasi
+scikit-learn>=1.4
+
+# Clustering untuk data kategorikal & campuran: K-Modes dan K-Prototypes
+kmodes>=0.12.2
+
+# Memuat model tersimpan telco_churn_model.pkl (opsional)
+joblib>=1.3
+
+# Grafik interaktif: donut, bar, gauge, ROC curve, heatmap, scatter PCA, box plot
+plotly>=5.20

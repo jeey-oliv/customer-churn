@@ -1,0 +1,14 @@
+# 📡 Tema platformer 8-bit: biru pastel (dominan) + sedikit pink 🐱
+[theme]
+base = "light"
+primaryColor = "#4A90C8"              # biru: tombol, slider, radio, checkbox
+backgroundColor = "#CDEBFC"           # langit biru pastel
+secondaryBackgroundColor = "#EAF6FF"  # latar input & widget
+textColor = "#2F4A68"                 # navy lembut
+font = "sans serif"
+
+[server]
+maxUploadSize = 50                    # batas upload CSV (MB)
+
+[browser]
+gatherUsageStats = false
